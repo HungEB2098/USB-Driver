@@ -15,13 +15,15 @@
 #define MY_USB_PRODUCT_ID_STM   0x374b  /* Ví dụ: Flash Drive */
 // --> Cáp STLink STM32F429 Disc
 
-#define MY_USB_VENDOR_ID_SANDISK    0x0781  /* Ví dụ: Silicon Motion, Inc. - SM3255AA/AB */
-#define MY_USB_PRODUCT_ID_SANDISK   0x5567  /* Ví dụ: Flash Drive */
-// --> Cáp STLink STM32F429 Disc
+#define MY_USB_VENDOR_ID_SANDISK    0x0781  
+#define MY_USB_PRODUCT_ID_SANDISK   0x5567 
+
+#define MY_USB_VENDOR_ID_MiroSDCard_READER    0x05e3  
+#define MY_USB_PRODUCT_ID_MiroSDCard_READER   0x0751  
 
 /* Bảng ID các thiết bị mà driver này hỗ trợ */
 static const struct usb_device_id my_usb_id_table[] = {
-    { USB_DEVICE(MY_USB_VENDOR_ID_SANDISK, MY_USB_PRODUCT_ID_SANDISK) },
+    { USB_DEVICE(MY_USB_VENDOR_ID, MY_USB_PRODUCT_ID) },
     { } /* Kết thúc bảng ID */
 };
 
